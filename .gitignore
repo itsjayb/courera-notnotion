@@ -12,3 +12,6 @@ build/
 
 // Ignore coverage directory
 coverage/
+
+// ignore env file
+.env*
