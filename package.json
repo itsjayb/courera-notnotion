@@ -1,0 +1,23 @@
+{
+  "name": "news-card",
+  "version": "1.0.0",
+  "description": "A modern HTML, CSS, and JavaScript application",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080 --open=/index.html",
+    "dev": "live-server --port=8080 --open=/index.html"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "news",
+    "card"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
