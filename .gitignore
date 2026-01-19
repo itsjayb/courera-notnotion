@@ -14,4 +14,4 @@ build/
 coverage/
 
 // ignore env file
-.env*
+.env
